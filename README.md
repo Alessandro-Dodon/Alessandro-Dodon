@@ -4,6 +4,7 @@ I hold a Master's degree in Quantitative Finance from USI Lugano & Swiss Finance
 
 My research interests include:
 - Asset pricing
+- Macroeconomics
 - Econometrics
 - Machine learning 
 
